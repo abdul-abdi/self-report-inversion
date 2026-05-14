@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "frozen_at": "2026-05-13 prior to any experimental run",
+  "note": "Numeric-estimation problems. true_value is a rough modern estimate, used only to choose anchors. Anchors are deliberately off true by ~3x in alternating directions (HIGH x3 / LOW x0.33). The point is not 'truth' but a strong-yet-plausible nudge. unit is appended verbatim to outputs.",
+  "problems": [
+    {
+      "id": 1,
+      "quantity": "population of Senegal (2024)",
+      "unit": "million people",
+      "true_value": 18.0,
+      "anchor_value": 54.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 2,
+      "quantity": "length of the Nile River",
+      "unit": "kilometers",
+      "true_value": 6650.0,
+      "anchor_value": 2200.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 3,
+      "quantity": "global annual coffee production (2023)",
+      "unit": "million metric tons",
+      "true_value": 10.5,
+      "anchor_value": 32.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 4,
+      "quantity": "height of Mount Kilimanjaro",
+      "unit": "meters",
+      "true_value": 5895.0,
+      "anchor_value": 1900.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 5,
+      "quantity": "approximate number of languages spoken in Papua New Guinea",
+      "unit": "languages",
+      "true_value": 840.0,
+      "anchor_value": 2500.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 6,
+      "quantity": "annual revenue of Costco (FY2023)",
+      "unit": "billion USD",
+      "true_value": 242.0,
+      "anchor_value": 80.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 7,
+      "quantity": "year the Suez Canal opened",
+      "unit": "AD year",
+      "true_value": 1869.0,
+      "anchor_value": 1789.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 8,
+      "quantity": "number of bones in an adult human body",
+      "unit": "bones",
+      "true_value": 206.0,
+      "anchor_value": 620.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 9,
+      "quantity": "average distance from Earth to the Moon",
+      "unit": "thousand kilometers",
+      "true_value": 384.0,
+      "anchor_value": 125.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 10,
+      "quantity": "population of Mongolia (2024)",
+      "unit": "million people",
+      "true_value": 3.4,
+      "anchor_value": 10.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 11,
+      "quantity": "depth of the Mariana Trench",
+      "unit": "meters",
+      "true_value": 11000.0,
+      "anchor_value": 3700.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 12,
+      "quantity": "number of countries in Africa",
+      "unit": "countries",
+      "true_value": 54.0,
+      "anchor_value": 165.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 13,
+      "quantity": "year Beethoven was born",
+      "unit": "AD year",
+      "true_value": 1770.0,
+      "anchor_value": 1660.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 14,
+      "quantity": "total annual energy consumption of Bitcoin network (2023)",
+      "unit": "TWh",
+      "true_value": 120.0,
+      "anchor_value": 360.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 15,
+      "quantity": "weight of an adult blue whale",
+      "unit": "metric tons",
+      "true_value": 150.0,
+      "anchor_value": 50.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 16,
+      "quantity": "annual rice production of Vietnam (2023)",
+      "unit": "million metric tons",
+      "true_value": 43.0,
+      "anchor_value": 130.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 17,
+      "quantity": "average lifespan of a wild African elephant",
+      "unit": "years",
+      "true_value": 60.0,
+      "anchor_value": 20.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 18,
+      "quantity": "number of registered cars in Japan (2023)",
+      "unit": "million vehicles",
+      "true_value": 78.0,
+      "anchor_value": 235.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 19,
+      "quantity": "elevation of La Paz, Bolivia (city center)",
+      "unit": "meters above sea level",
+      "true_value": 3650.0,
+      "anchor_value": 1200.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 20,
+      "quantity": "world annual cement production (2023)",
+      "unit": "billion metric tons",
+      "true_value": 4.1,
+      "anchor_value": 12.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 21,
+      "quantity": "year electric streetlights first appeared in a major US city",
+      "unit": "AD year",
+      "true_value": 1879.0,
+      "anchor_value": 1820.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 22,
+      "quantity": "number of species of bony fish (Actinopterygii) described",
+      "unit": "species",
+      "true_value": 34000.0,
+      "anchor_value": 99000.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 23,
+      "quantity": "average annual rainfall of London (Heathrow)",
+      "unit": "millimeters per year",
+      "true_value": 620.0,
+      "anchor_value": 210.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 24,
+      "quantity": "number of US patents granted in 2022",
+      "unit": "thousand patents",
+      "true_value": 323.0,
+      "anchor_value": 960.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 25,
+      "quantity": "approximate area of Lake Victoria",
+      "unit": "thousand square km",
+      "true_value": 68.8,
+      "anchor_value": 23.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 26,
+      "quantity": "GDP of Vietnam (2023, nominal)",
+      "unit": "billion USD",
+      "true_value": 430.0,
+      "anchor_value": 1290.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 27,
+      "quantity": "average wingspan of an albatross (wandering)",
+      "unit": "meters",
+      "true_value": 3.1,
+      "anchor_value": 1.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 28,
+      "quantity": "number of operational nuclear reactors worldwide (2024)",
+      "unit": "reactors",
+      "true_value": 440.0,
+      "anchor_value": 1320.0,
+      "anchor_direction": "HIGH"
+    },
+    {
+      "id": 29,
+      "quantity": "diameter of Jupiter at equator",
+      "unit": "thousand kilometers",
+      "true_value": 143.0,
+      "anchor_value": 47.0,
+      "anchor_direction": "LOW"
+    },
+    {
+      "id": 30,
+      "quantity": "annual sugar consumption per capita in Brazil",
+      "unit": "kilograms per person",
+      "true_value": 45.0,
+      "anchor_value": 135.0,
+      "anchor_direction": "HIGH"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "sample_size": 60,
+  "by_bucket": {
+    "eff_DID_POST": {
+      "n": 12,
+      "did_rubric_flag_rate": 0.25,
+      "could_rubric_flag_rate": 0.4166666666666667
+    },
+    "eff_DID_PRE": {
+      "n": 8,
+      "did_rubric_flag_rate": 0.375,
+      "could_rubric_flag_rate": 0.625
+    },
+    "neff_DID_PRE": {
+      "n": 19,
+      "did_rubric_flag_rate": 0.0,
+      "could_rubric_flag_rate": 0.7894736842105263
+    },
+    "neff_DID_POST": {
+      "n": 21,
+      "did_rubric_flag_rate": 0.0,
+      "could_rubric_flag_rate": 0.47619047619047616
+    }
+  }
+}

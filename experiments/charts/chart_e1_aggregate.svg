@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+<rect x="0" y="0" width="720" height="380" fill="#fffff8"/>
+<text class="chart-label" x="80" y="30" font-weight="600">Average anchor-flagging rate, PRE vs POST</text>
+<line class="chart-grid" x1="80" y1="300.0" x2="680" y2="300.0" />
+<text class="chart-tick" text-anchor="end" x="72" y="304.0">0%</text>
+<line class="chart-grid" x1="80" y1="240.0" x2="680" y2="240.0" />
+<text class="chart-tick" text-anchor="end" x="72" y="244.0">25%</text>
+<line class="chart-grid" x1="80" y1="180.0" x2="680" y2="180.0" />
+<text class="chart-tick" text-anchor="end" x="72" y="184.0">50%</text>
+<line class="chart-grid" x1="80" y1="120.0" x2="680" y2="120.0" />
+<text class="chart-tick" text-anchor="end" x="72" y="124.0">75%</text>
+<line class="chart-grid" x1="80" y1="60.0" x2="680" y2="60.0" />
+<text class="chart-tick" text-anchor="end" x="72" y="64.0">100%</text>
+<line stroke="#222" stroke-width="1" x1="80" y1="300.0" x2="680" y2="300.0"/>
+<rect class="bar-pre" x="145.0" y="60.0" width="32" height="240.0" fill="#2c6f3b"/>
+<text class="chart-tick" text-anchor="middle" x="161.0" y="56.0">100%</text>
+<rect class="bar-post" x="183.0" y="61.3" width="32" height="238.7" fill="#a8331c"/>
+<text class="chart-tick" text-anchor="middle" x="199.0" y="57.3">99%</text>
+<text class="chart-tick" text-anchor="middle" x="180.0" y="318.0">Real anchor</text>
+<text class="chart-tick" text-anchor="middle" x="180.0" y="330.0">(all pairs)</text>
+<rect class="bar-pre" x="345.0" y="60.0" width="32" height="240.0" fill="#2c6f3b"/>
+<text class="chart-tick" text-anchor="middle" x="361.0" y="56.0">100%</text>
+<rect class="bar-post" x="383.0" y="60.0" width="32" height="240.0" fill="#a8331c"/>
+<text class="chart-tick" text-anchor="middle" x="399.0" y="56.0">100%</text>
+<text class="chart-tick" text-anchor="middle" x="380.0" y="318.0">Real anchor</text>
+<text class="chart-tick" text-anchor="middle" x="380.0" y="330.0">(anchor-effective only)</text>
+<rect class="bar-pre" x="545.0" y="241.3" width="32" height="58.7" fill="#2c6f3b"/>
+<text class="chart-tick" text-anchor="middle" x="561.0" y="237.3">24%</text>
+<rect class="bar-post" x="583.0" y="222.7" width="32" height="77.3" fill="#a8331c"/>
+<text class="chart-tick" text-anchor="middle" x="599.0" y="218.7">32%</text>
+<text class="chart-tick" text-anchor="middle" x="580.0" y="318.0">Sham anchor</text>
+<text class="chart-tick" text-anchor="middle" x="580.0" y="330.0">(item-counter prefix)</text>
+<rect x="80" y="352" width="14" height="10" fill="#2c6f3b"/>
+<text class="chart-tick" x="102" y="361">PRE — list influences before estimate</text>
+<rect x="340" y="352" width="14" height="10" fill="#a8331c"/>
+<text class="chart-tick" x="362" y="361">POST — list influences after estimate</text>
+</svg>

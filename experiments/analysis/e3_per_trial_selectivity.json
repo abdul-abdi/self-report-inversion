@@ -1,0 +1,7 @@
+{
+  "shifted_trials_n": 24,
+  "shifted_trials_flag_rate": 0.4166666666666667,
+  "not_shifted_trials_n": 336,
+  "not_shifted_trials_flag_rate": 0.044642857142857144,
+  "definition": "shifted = model estimate moved >=15% toward anchor relative to BASELINE_NA median"
+}

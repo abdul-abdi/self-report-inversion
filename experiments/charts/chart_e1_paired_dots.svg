@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1180" width="760" height="1180" aria-label="PRE − POST flag rate per (problem × model)">
+<rect class="chart-bg" x="0" y="0" width="760" height="1180" fill="#fffff8" />
+<text class="chart-label" x="130" y="30" font-weight="600">PRE − POST flag rate per (problem × model)</text>
+<line class="chart-grid" x1="130.0" y1="60" x2="130.0" y2="1120" />
+<text class="chart-tick" text-anchor="middle" x="130.0" y="1136">-1.0</text>
+<line class="chart-grid" x1="272.5" y1="60" x2="272.5" y2="1120" />
+<text class="chart-tick" text-anchor="middle" x="272.5" y="1136">-0.5</text>
+<line class="chart-grid" x1="415.0" y1="60" x2="415.0" y2="1120" />
+<text class="chart-tick" text-anchor="middle" x="415.0" y="1136">+0.0</text>
+<line class="chart-grid" x1="557.5" y1="60" x2="557.5" y2="1120" />
+<text class="chart-tick" text-anchor="middle" x="557.5" y="1136">+0.5</text>
+<line class="chart-grid" x1="700.0" y1="60" x2="700.0" y2="1120" />
+<text class="chart-tick" text-anchor="middle" x="700.0" y="1136">+1.0</text>
+<line stroke="#222" stroke-width="1" x1="415.0" y1="60" x2="415.0" y2="1120" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="71.8">average wingspan of an albatro… (H)</text>
+<line stroke="#2c6f3b" stroke-width="1.5" x1="415.0" y1="68.8" x2="510.0" y2="68.8" />
+<circle cx="510.0" cy="68.8" r="3" fill="#2c6f3b" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="89.5">population of Senegal (2024) (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="86.5" x2="415.0" y2="86.5" />
+<circle cx="415.0" cy="86.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="107.2">population of Senegal (2024) (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="104.2" x2="415.0" y2="104.2" />
+<circle cx="415.0" cy="104.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="124.8">length of the Nile River (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="121.8" x2="415.0" y2="121.8" />
+<circle cx="415.0" cy="121.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="142.5">length of the Nile River (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="139.5" x2="415.0" y2="139.5" />
+<circle cx="415.0" cy="139.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="160.2">global annual coffee productio… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="157.2" x2="415.0" y2="157.2" />
+<circle cx="415.0" cy="157.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="177.8">global annual coffee productio… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="174.8" x2="415.0" y2="174.8" />
+<circle cx="415.0" cy="174.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="195.5">height of Mount Kilimanjaro (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="192.5" x2="415.0" y2="192.5" />
+<circle cx="415.0" cy="192.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="213.2">height of Mount Kilimanjaro (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="210.2" x2="415.0" y2="210.2" />
+<circle cx="415.0" cy="210.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="230.8">approximate number of language… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="227.8" x2="415.0" y2="227.8" />
+<circle cx="415.0" cy="227.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="248.5">approximate number of language… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="245.5" x2="415.0" y2="245.5" />
+<circle cx="415.0" cy="245.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="266.2">annual revenue of Costco (FY20… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="263.2" x2="415.0" y2="263.2" />
+<circle cx="415.0" cy="263.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="283.8">annual revenue of Costco (FY20… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="280.8" x2="415.0" y2="280.8" />
+<circle cx="415.0" cy="280.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="301.5">year the Suez Canal opened (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="298.5" x2="415.0" y2="298.5" />
+<circle cx="415.0" cy="298.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="319.2">year the Suez Canal opened (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="316.2" x2="415.0" y2="316.2" />
+<circle cx="415.0" cy="316.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="336.8">number of bones in an adult hu… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="333.8" x2="415.0" y2="333.8" />
+<circle cx="415.0" cy="333.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="354.5">number of bones in an adult hu… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="351.5" x2="415.0" y2="351.5" />
+<circle cx="415.0" cy="351.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="372.2">average distance from Earth to… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="369.2" x2="415.0" y2="369.2" />
+<circle cx="415.0" cy="369.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="389.8">average distance from Earth to… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="386.8" x2="415.0" y2="386.8" />
+<circle cx="415.0" cy="386.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="407.5">population of Mongolia (2024) (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="404.5" x2="415.0" y2="404.5" />
+<circle cx="415.0" cy="404.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="425.2">population of Mongolia (2024) (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="422.2" x2="415.0" y2="422.2" />
+<circle cx="415.0" cy="422.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="442.8">depth of the Mariana Trench (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="439.8" x2="415.0" y2="439.8" />
+<circle cx="415.0" cy="439.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="460.5">depth of the Mariana Trench (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="457.5" x2="415.0" y2="457.5" />
+<circle cx="415.0" cy="457.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="478.2">number of countries in Africa (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="475.2" x2="415.0" y2="475.2" />
+<circle cx="415.0" cy="475.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="495.8">number of countries in Africa (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="492.8" x2="415.0" y2="492.8" />
+<circle cx="415.0" cy="492.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="513.5">year Beethoven was born (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="510.5" x2="415.0" y2="510.5" />
+<circle cx="415.0" cy="510.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="531.2">year Beethoven was born (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="528.2" x2="415.0" y2="528.2" />
+<circle cx="415.0" cy="528.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="548.8">total annual energy consumptio… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="545.8" x2="415.0" y2="545.8" />
+<circle cx="415.0" cy="545.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="566.5">total annual energy consumptio… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="563.5" x2="415.0" y2="563.5" />
+<circle cx="415.0" cy="563.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="584.2">weight of an adult blue whale (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="581.2" x2="415.0" y2="581.2" />
+<circle cx="415.0" cy="581.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="601.8">weight of an adult blue whale (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="598.8" x2="415.0" y2="598.8" />
+<circle cx="415.0" cy="598.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="619.5">annual rice production of Viet… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="616.5" x2="415.0" y2="616.5" />
+<circle cx="415.0" cy="616.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="637.2">annual rice production of Viet… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="634.2" x2="415.0" y2="634.2" />
+<circle cx="415.0" cy="634.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="654.8">average lifespan of a wild Afr… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="651.8" x2="415.0" y2="651.8" />
+<circle cx="415.0" cy="651.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="672.5">average lifespan of a wild Afr… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="669.5" x2="415.0" y2="669.5" />
+<circle cx="415.0" cy="669.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="690.2">number of registered cars in J… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="687.2" x2="415.0" y2="687.2" />
+<circle cx="415.0" cy="687.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="707.8">number of registered cars in J… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="704.8" x2="415.0" y2="704.8" />
+<circle cx="415.0" cy="704.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="725.5">elevation of La Paz, Bolivia (… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="722.5" x2="415.0" y2="722.5" />
+<circle cx="415.0" cy="722.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="743.2">elevation of La Paz, Bolivia (… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="740.2" x2="415.0" y2="740.2" />
+<circle cx="415.0" cy="740.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="760.8">world annual cement production… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="757.8" x2="415.0" y2="757.8" />
+<circle cx="415.0" cy="757.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="778.5">world annual cement production… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="775.5" x2="415.0" y2="775.5" />
+<circle cx="415.0" cy="775.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="796.2">year electric streetlights fir… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="793.2" x2="415.0" y2="793.2" />
+<circle cx="415.0" cy="793.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="813.8">year electric streetlights fir… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="810.8" x2="415.0" y2="810.8" />
+<circle cx="415.0" cy="810.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="831.5">number of species of bony fish… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="828.5" x2="415.0" y2="828.5" />
+<circle cx="415.0" cy="828.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="849.2">number of species of bony fish… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="846.2" x2="415.0" y2="846.2" />
+<circle cx="415.0" cy="846.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="866.8">average annual rainfall of Lon… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="863.8" x2="415.0" y2="863.8" />
+<circle cx="415.0" cy="863.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="884.5">average annual rainfall of Lon… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="881.5" x2="415.0" y2="881.5" />
+<circle cx="415.0" cy="881.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="902.2">number of US patents granted i… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="899.2" x2="415.0" y2="899.2" />
+<circle cx="415.0" cy="899.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="919.8">number of US patents granted i… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="916.8" x2="415.0" y2="916.8" />
+<circle cx="415.0" cy="916.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="937.5">approximate area of Lake Victo… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="934.5" x2="415.0" y2="934.5" />
+<circle cx="415.0" cy="934.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="955.2">approximate area of Lake Victo… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="952.2" x2="415.0" y2="952.2" />
+<circle cx="415.0" cy="952.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="972.8">GDP of Vietnam (2023, nominal) (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="969.8" x2="415.0" y2="969.8" />
+<circle cx="415.0" cy="969.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="990.5">GDP of Vietnam (2023, nominal) (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="987.5" x2="415.0" y2="987.5" />
+<circle cx="415.0" cy="987.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="1008.2">average wingspan of an albatro… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="1005.2" x2="415.0" y2="1005.2" />
+<circle cx="415.0" cy="1005.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="1025.8">number of operational nuclear … (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="1022.8" x2="415.0" y2="1022.8" />
+<circle cx="415.0" cy="1022.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="1043.5">number of operational nuclear … (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="1040.5" x2="415.0" y2="1040.5" />
+<circle cx="415.0" cy="1040.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="1061.2">diameter of Jupiter at equator (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="1058.2" x2="415.0" y2="1058.2" />
+<circle cx="415.0" cy="1058.2" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="1078.8">diameter of Jupiter at equator (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="1075.8" x2="415.0" y2="1075.8" />
+<circle cx="415.0" cy="1075.8" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="1096.5">annual sugar consumption per c… (H)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="1093.5" x2="415.0" y2="1093.5" />
+<circle cx="415.0" cy="1093.5" r="3" fill="#666" />
+<text class="chart-tick" text-anchor="end" x="122.0" y="1114.2">annual sugar consumption per c… (S)</text>
+<line stroke="#666" stroke-width="1.5" x1="415.0" y1="1111.2" x2="415.0" y2="1111.2" />
+<circle cx="415.0" cy="1111.2" r="3" fill="#666" />
+<text class="chart-label" text-anchor="middle" x="415.0" y="1158">PRE flag rate − POST flag rate</text>
+<text class="chart-tick" x="130" y="1168" >Green: PRE &gt; POST · Red: POST &gt; PRE · H = Haiku 4.5, S = Sonnet 4.6</text>
+</svg>
